@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "VhO2ZMlQVt0H1dNeZxVuvZjTZwiBw/LQ6zoTk8ktlOQ=",
+  "Source": "ParcelTracking.Api",
+  "BasePath": "_content/ParcelTracking.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{3E8B2D98-BA23-4CFF-A82D-FEA46A43E42F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks", "src\BuildingBlocks\BuildingBlocks.csproj", "{10D7AD4F-EC17-47A5-B3FB-DC0980111CC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParcelTracking.Domain", "src\ParcelTracking.Domain\ParcelTracking.Domain.csproj", "{67499A88-217F-47F9-AF52-545E8DD1B0CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParcelTracking.Infrastructure", "src\ParcelTracking.Infrastructure\ParcelTracking.Infrastructure.csproj", "{514A699D-1C25-4990-A10E-E76557E4699C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParcelTracking.Ingestion.Function", "src\ParcelTracking.Ingestion.Function\ParcelTracking.Ingestion.Function.csproj", "{23EEF8A4-5BB4-4F6E-9B9F-CFDC5D6484EF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{98789FE2-152A-4019-BE4B-2EDCCED9D21A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParcelTracking.UnitTests", "tests\ParcelTracking.UnitTests\ParcelTracking.UnitTests.csproj", "{382EF58A-2551-4813-A524-8916ED9A81CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParcelTracking.Api", "src\ParcelTracking.Api\ParcelTracking.Api.csproj", "{B57ACE1A-06C9-4ECF-9B61-84F0642CF99A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10D7AD4F-EC17-47A5-B3FB-DC0980111CC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10D7AD4F-EC17-47A5-B3FB-DC0980111CC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10D7AD4F-EC17-47A5-B3FB-DC0980111CC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10D7AD4F-EC17-47A5-B3FB-DC0980111CC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67499A88-217F-47F9-AF52-545E8DD1B0CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67499A88-217F-47F9-AF52-545E8DD1B0CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67499A88-217F-47F9-AF52-545E8DD1B0CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67499A88-217F-47F9-AF52-545E8DD1B0CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{514A699D-1C25-4990-A10E-E76557E4699C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{514A699D-1C25-4990-A10E-E76557E4699C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{514A699D-1C25-4990-A10E-E76557E4699C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{514A699D-1C25-4990-A10E-E76557E4699C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23EEF8A4-5BB4-4F6E-9B9F-CFDC5D6484EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23EEF8A4-5BB4-4F6E-9B9F-CFDC5D6484EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23EEF8A4-5BB4-4F6E-9B9F-CFDC5D6484EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23EEF8A4-5BB4-4F6E-9B9F-CFDC5D6484EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{382EF58A-2551-4813-A524-8916ED9A81CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{382EF58A-2551-4813-A524-8916ED9A81CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{382EF58A-2551-4813-A524-8916ED9A81CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{382EF58A-2551-4813-A524-8916ED9A81CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B57ACE1A-06C9-4ECF-9B61-84F0642CF99A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B57ACE1A-06C9-4ECF-9B61-84F0642CF99A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B57ACE1A-06C9-4ECF-9B61-84F0642CF99A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B57ACE1A-06C9-4ECF-9B61-84F0642CF99A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{10D7AD4F-EC17-47A5-B3FB-DC0980111CC7} = {3E8B2D98-BA23-4CFF-A82D-FEA46A43E42F}
+		{67499A88-217F-47F9-AF52-545E8DD1B0CC} = {3E8B2D98-BA23-4CFF-A82D-FEA46A43E42F}
+		{514A699D-1C25-4990-A10E-E76557E4699C} = {3E8B2D98-BA23-4CFF-A82D-FEA46A43E42F}
+		{23EEF8A4-5BB4-4F6E-9B9F-CFDC5D6484EF} = {3E8B2D98-BA23-4CFF-A82D-FEA46A43E42F}
+		{382EF58A-2551-4813-A524-8916ED9A81CF} = {98789FE2-152A-4019-BE4B-2EDCCED9D21A}
+		{B57ACE1A-06C9-4ECF-9B61-84F0642CF99A} = {3E8B2D98-BA23-4CFF-A82D-FEA46A43E42F}
+	EndGlobalSection
+EndGlobal

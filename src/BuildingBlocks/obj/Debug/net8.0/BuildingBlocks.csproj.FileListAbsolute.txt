@@ -1,0 +1,14 @@
+C:\code\ParcelTrackingSystemPOC\src\ParcelTracking.Ingestion.Function\bin\output\BuildingBlocks.deps.json
+C:\code\ParcelTrackingSystemPOC\src\ParcelTracking.Ingestion.Function\bin\output\BuildingBlocks.dll
+C:\code\ParcelTrackingSystemPOC\src\ParcelTracking.Ingestion.Function\bin\output\BuildingBlocks.pdb
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\bin\Debug\net8.0\BuildingBlocks.deps.json
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\bin\Debug\net8.0\BuildingBlocks.dll
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\bin\Debug\net8.0\BuildingBlocks.pdb
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\BuildingBlocks.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\BuildingBlocks.AssemblyInfoInputs.cache
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\BuildingBlocks.AssemblyInfo.cs
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\BuildingBlocks.csproj.CoreCompileInputs.cache
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\BuildingBlocks.dll
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\refint\BuildingBlocks.dll
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\BuildingBlocks.pdb
+C:\code\ParcelTrackingSystemPOC\src\BuildingBlocks\obj\Debug\net8.0\ref\BuildingBlocks.dll
